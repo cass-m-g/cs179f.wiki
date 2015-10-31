@@ -1,0 +1,1 @@
+![](http://gemsres.com/story/aug05/117909/linux-carrier-fig1.gif)
